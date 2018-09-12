@@ -1,1 +1,1 @@
-Welcome to the bgfx wiki!
+See: https://bkaradzic.github.io/bgfx/
